@@ -1,0 +1,13 @@
+metric,value
+obs_mean_abs_delta,0.004833734594285488
+null_mean_abs_delta,0.0031045851764210965
+null_std_abs_delta,0.0021571680855792448
+empirical_p,0.205
+sign_consistency_top_k,0.9393939393939394
+binomial_p,6.542541086673737e-08
+dominant_direction,L→G
+k,33
+n_positive_top_k,31
+n_negative_top_k,2
+L_SITE,"[88, 246, 253]"
+G_SITE,"[102, 224, 288]"
