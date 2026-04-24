@@ -94,14 +94,6 @@ Figures are written to `paper/figures/`.
 
 ---
 
-## Pre-computed results
-
-`analysis/data/processed/` contains the CSV outputs from each step. The 255 MB
-attention-map cache (`a2a_attention_maps.pt`) is not tracked; regenerate it by
-running Step 1.
-
----
-
 ## Citation
 
 *To be added upon bioRxiv submission.*

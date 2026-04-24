@@ -4,5 +4,5 @@ __pycache__/
 .DS_Store
 *.egg-info/
 .venv/
-analysis/data/processed/a2a_attention_maps.pt
-analysis/data/raw/
+analysis/data/
+paper/figures/
